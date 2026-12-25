@@ -85,7 +85,7 @@ clangStdenv.mkDerivation (finalAttrs: {
     owner = "OrcaSlicer";
     repo = "OrcaSlicer";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-zI/j86qAYeDpw/6RW1DQCXKstuJcDFWjvg29J1bHTUA=";
+    hash = "";
   };
 
   __structuredAttrs = true;
