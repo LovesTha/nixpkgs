@@ -79,13 +79,13 @@ in
 # with --cores 32 on clang).
 clangStdenv.mkDerivation (finalAttrs: {
   pname = "orca-slicer";
-  version = "2.5.4";
+  version = "2.5.5";
 
   src = fetchFromGitHub {
     owner = "OrcaSlicer";
     repo = "OrcaSlicer";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-tHi1F0PUdbtxThsmS+agz6Ye6TqoHUD5Wc6uSWYfoDQ=";
+    hash = "";
   };
 
   __structuredAttrs = true;
